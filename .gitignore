@@ -1,0 +1,7 @@
+# Données à télécharger (voir README)
+pca/diabetes.txt
+neural_network/UCI_Credit_Card.csv
+
+__pycache__/
+.venv/
+.idea/
